@@ -1,21 +1,23 @@
 package RPG.menus;
 
 import RPG.personagem.Personagem;
-
-import java.util.Scanner;
+import RPG.entrada.Console;
 
 public class CriacaoPersonagem {
 
-    public Personagem criarPersonagem() {
+    private Console console;
+    public CriacaoPersonagem(Console console) {
+        this.console = console;
+    }
 
-        Scanner scanner = new Scanner(System.in);
+    public Personagem criarPersonagem() {
 
         System.out.println();
         System.out.println("========== Criando seu Herói ==========");
 
         System.out.println();
         System.out.print("Escolha seu Nome: ");
-        String nome = scanner.nextLine();
+        String nome = console.lerTexto();
 
         Personagem novoPersonagem = new Personagem(nome, 100, 100, 10, 5);
 
