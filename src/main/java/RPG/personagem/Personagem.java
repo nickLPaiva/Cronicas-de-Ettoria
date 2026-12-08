@@ -51,4 +51,13 @@ public class Personagem {
             return nivel;
         }
 
+        public void receberDano(int dano) {
+
+            vida = vida - dano;
+
+            if (vida < 0) {
+                vida = 0;
+            }
+        }
+
 }

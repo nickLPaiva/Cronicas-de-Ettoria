@@ -19,7 +19,7 @@ public class CriacaoPersonagem {
         System.out.print("Escolha seu Nome: ");
         String nome = console.lerTexto();
 
-        Personagem novoPersonagem = new Personagem(nome, 100, 100, 10, 5);
+        Personagem novoPersonagem = new Personagem(nome, 100, 100, 20, 10);
 
         return novoPersonagem;
 
