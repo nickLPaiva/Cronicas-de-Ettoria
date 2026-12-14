@@ -42,9 +42,9 @@ public class GameManager {
 
         while(jogando) {
 
-            int escolhaMenuPricipal = menuPrincipal.exibir();
+            int escolhaMenuPrincipal = menuPrincipal.exibir();
 
-            switch (escolhaMenuPricipal) {
+            switch (escolhaMenuPrincipal) {
 
                 case 1:
                     //Ferreiro
@@ -77,6 +77,10 @@ public class GameManager {
                 default:
                     System.out.println("Opção inválida!");
                     break;
+            }
+
+            if (jogando == false) {
+                menuInicial.exibir();
             }
 
         }
