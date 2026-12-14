@@ -15,34 +15,27 @@ public class Floresta {
 
     public void explorar(Personagem jogador) {
 
-        System.out.println();
-        System.out.println("=============== FLORESTA ===============");
+        System.out.println("\n=============== FLORESTA ===============");
 
-        System.out.println();
-        System.out.println("Você adentrou a floresta");
+        System.out.println("\nVocê adentrou a floresta");
         System.out.println("Um monstro apareceu");
-        System.out.println();
-        System.out.println("O que você faz?");
+        System.out.println("\nO que você faz?");
 
-        System.out.println();
-        System.out.println("1 - Lutar");
+        System.out.println("\n1 - Lutar");
         System.out.println("0 - Fugir de volta");
 
-        System.out.println();
-        System.out.print("Escolha uma opção: ");
+        System.out.print("\nEscolha uma opção: ");
 
         int escolha = console.lerInteiro();
 
         if (escolha == 1) {
-            System.out.println();
-            System.out.println("Você decidiu lutar!");
+            System.out.println("\nVocê decidiu lutar!");
             Goblin goblin = new Goblin();
             Combate combate = new Combate(jogador, goblin, console);
             combate.iniciar();
 
         } else if (escolha == 0) {
-            System.out.println();
-            System.out.println("Você fugiu de volta.");
+            System.out.println("\nVocê fugiu de volta.");
         } else {
             System.out.println("Opção inválida");
         }

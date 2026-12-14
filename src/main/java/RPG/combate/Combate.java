@@ -20,11 +20,9 @@ public class Combate {
 
     public void exibirStatus() {
 
-        System.out.println();
-        System.out.println("============================== COMBATE ==============================");
-        System.out.println();
+        System.out.println("\n============================== COMBATE ==============================");
 
-        System.out.print(jogador.getNome() + " - " + "Vida: " + jogador.getVida() + "/" + jogador.getVidaMaxima() + " - " + "Dano: " + jogador.getAtaque() + " - " + "Defesa: " + jogador.getDefesa() + " | ");
+        System.out.print("\n" + jogador.getNome() + " - " + "Vida: " + jogador.getVida() + "/" + jogador.getVidaMaxima() + " - " + "Dano: " + jogador.getAtaque() + " - " + "Defesa: " + jogador.getDefesa() + " | ");
         System.out.println(monstro.getNome() + " - " + "Vida: " + monstro.getVida() + "/" + monstro.getVidaMaxima() + " - " +  "Dano: " + monstro.getAtaque() + " - " + "Defesa: " + monstro.getDefesa());
         System.out.println();
     }
@@ -38,11 +36,9 @@ public class Combate {
             System.out.println("Sua vez de Atacar!");
             System.out.println("O que você faz?");
 
-            System.out.println();
-            System.out.println("1 - Atacar com espada");
+            System.out.println("\n1 - Atacar com espada");
 
-            System.out.println();
-            System.out.print("Escolha uma opção: ");
+            System.out.print("\nEscolha uma opção: ");
 
             int escolha = console.lerInteiro();
 
@@ -54,7 +50,7 @@ public class Combate {
 
                     monstro.receberDano(danoJogador);
 
-                    System.out.println("Você causou " + danoJogador + " de dano em " + monstro.getNome());
+                    System.out.println("\nVocê causou " + danoJogador + " de dano em " + monstro.getNome());
 
                     if (monstro.getVida() > 0) {
 

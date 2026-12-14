@@ -13,13 +13,11 @@ public class MenuInicial {
 
         System.out.println("=============== Crônicas de Ettoria ===============");
 
-        System.out.println();
-        System.out.println("1 - Novo Jogo");
+        System.out.println("\n1 - Novo Jogo");
 
         System.out.println("0 - Sair");
-        System.out.println();
 
-        System.out.print("Escolha uma Opção: ");
+        System.out.print("\nEscolha uma Opção: ");
 
         int escolha = console.lerInteiro();
 

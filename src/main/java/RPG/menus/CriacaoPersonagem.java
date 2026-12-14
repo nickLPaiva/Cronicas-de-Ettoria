@@ -12,11 +12,10 @@ public class CriacaoPersonagem {
 
     public Personagem criarPersonagem() {
 
-        System.out.println();
-        System.out.println("========== Criando seu Herói ==========");
 
-        System.out.println();
-        System.out.print("Escolha seu Nome: ");
+        System.out.println("\n========== Criando seu Herói ==========");
+
+        System.out.print("\nEscolha seu Nome: ");
         String nome = console.lerTexto();
 
         Personagem novoPersonagem = new Personagem(nome, 100, 100, 20, 10);

@@ -63,10 +63,8 @@ public class GameManager {
                     break;
 
                 case 5:
-                    System.out.println();
-                    System.out.println("============================== " + jogador.getNome() + " ==============================");
-                    System.out.println();
-                    System.out.println("Vida: " + jogador.getVida() + "/" + jogador.getVidaMaxima() + " | " + "Ataque: " + jogador.getAtaque() + " | " + "Defesa: " + jogador.getDefesa() + " | " + "Ouro: " + jogador.getOuro() + " | " + "Nível: " + jogador.getNivel());
+                    System.out.println("\n============================== " + jogador.getNome() + " ==============================");
+                    System.out.println("\nVida: " + jogador.getVida() + "/" + jogador.getVidaMaxima() + " | " + "Ataque: " + jogador.getAtaque() + " | " + "Defesa: " + jogador.getDefesa() + " | " + "Ouro: " + jogador.getOuro() + " | " + "Nível: " + jogador.getNivel());
                     break;
 
                 case 0:

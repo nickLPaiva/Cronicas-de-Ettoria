@@ -11,23 +11,19 @@ public class MenuPrincipal {
 
     public int exibir() {
 
-        System.out.println();
-        System.out.println("=============== Crônicas de Ettoria ===============");
+        System.out.println("\n=============== Crônicas de Ettoria ===============");
 
-        System.out.println();
-        System.out.println("Você está em Ettoria.");
+        System.out.println("\nVocê está em Ettoria.");
 
-        System.out.println();
-        System.out.println("1 - Ir ao ferreiro - em breve");
+        System.out.println("\n1 - Ir ao ferreiro - em breve");
         System.out.println("2 - Ir para a floresta");
         System.out.println("3 - Acampar (Risco de Evento)");
         System.out.println("4 - Hospedagem (15 Ouros)");
         System.out.println("5 - Ver status");
 
         System.out.println("0 - Sair");
-        System.out.println();
 
-        System.out.print("Escolha uma Opção: ");
+        System.out.print("\nEscolha uma Opção: ");
 
         int escolha = console.lerInteiro();
 
