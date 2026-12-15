@@ -60,6 +60,9 @@ public class Combate {
 
                         System.out.println("O monstro " + monstro.getNome() + " causou " + danoMonstro + " de dano em você");
                     }
+
+                default:
+                    System.out.println("\nOpção inválida!");
             }
 
             exibirStatus();

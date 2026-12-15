@@ -13,7 +13,7 @@ public class Floresta {
         this.console = console;
     }
 
-    public void explorar(Personagem jogador) {
+    public int exibir(Personagem jogador) {
 
         System.out.println("\n=============== FLORESTA ===============");
 
@@ -28,16 +28,7 @@ public class Floresta {
 
         int escolha = console.lerInteiro();
 
-        if (escolha == 1) {
-            System.out.println("\nVocê decidiu lutar!");
-            Goblin goblin = new Goblin();
-            Combate combate = new Combate(jogador, goblin, console);
-            combate.iniciar();
+        return escolha;
 
-        } else if (escolha == 0) {
-            System.out.println("\nVocê fugiu de volta.");
-        } else {
-            System.out.println("Opção inválida");
-        }
     }
 }

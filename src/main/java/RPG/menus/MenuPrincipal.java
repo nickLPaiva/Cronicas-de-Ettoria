@@ -17,8 +17,8 @@ public class MenuPrincipal {
 
         System.out.println("\n1 - Ir ao ferreiro - em breve");
         System.out.println("2 - Ir para a floresta");
-        System.out.println("3 - Acampar (Risco de Evento)");
-        System.out.println("4 - Hospedagem (15 Ouros)");
+        System.out.println("3 - Acampar (Risco de Evento) - em breve");
+        System.out.println("4 - Hospedagem (15 Ouros) - em breve");
         System.out.println("5 - Ver status");
 
         System.out.println("0 - Sair");

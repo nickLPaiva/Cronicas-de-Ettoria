@@ -17,4 +17,8 @@ public class Console {
     public int lerInteiro() {
         return Integer.parseInt(scanner.nextLine()); //Estava deixando a quebra de linha pendente quando utilizávamos nextInt(). Ao padronizar as leituras com nextLine() e converter os valores, resolvemos o problema.
     }
+
+    public void desligar() {
+        scanner.close();
+    }
 }

@@ -1,9 +1,11 @@
 package RPG.app;
 
+import RPG.combate.Combate;
 import RPG.entrada.Console;
 import RPG.menus.CriacaoPersonagem;
 import RPG.menus.MenuInicial;
 import RPG.menus.MenuPrincipal;
+import RPG.monstros.Goblin;
 import RPG.mundo.Floresta;
 import RPG.personagem.Personagem;
 
@@ -27,12 +29,34 @@ public class GameManager {
 
     public void iniciar() { //Cria a função iniciar
 
-        int escolhaMenuInicial = menuInicial.exibir(); //Chama a função exibir do MainMenu junto com o int escolha
-        if (escolhaMenuInicial == 1) {
-            jogador = menuCriacao.criarPersonagem();
+        boolean jogando = true;
 
-            iniciarMenuPrincipal();
+        while (jogando) {
+
+            int escolhaMenuInicial = menuInicial.exibir(); //Chama a função exibir do MainMenu junto com o int escolha
+
+            switch (escolhaMenuInicial) {
+
+                case 1:
+                    jogando = false;
+                    jogador = menuCriacao.criarPersonagem();
+                    iniciarMenuPrincipal();
+                    break;
+
+                case 0:
+                    jogando = false;
+                    console.desligar();
+                    break;
+
+                default:
+                    System.out.println("\nOpção inválida!");
+                    System.out.println();
+                    break;
+            }
+
         }
+
+
 
     }
 
@@ -51,7 +75,8 @@ public class GameManager {
                     break;
 
                 case 2:
-                    floresta.explorar(jogador);
+                    jogando = false;
+                    iniciarFloresta();
                     break;
 
                 case 3:
@@ -70,19 +95,50 @@ public class GameManager {
                 case 0:
                     //Sair
                     jogando = false;
+                    menuInicial.exibir();
                     break;
 
                 default:
-                    System.out.println("Opção inválida!");
+                    System.out.println("\nOpção inválida!");
                     break;
             }
 
-            if (jogando == false) {
-                menuInicial.exibir();
-            }
+
 
         }
 
     }
 
+    private void iniciarFloresta() {
+
+        boolean jogando = true;
+
+        while (jogando) {
+
+            int escolhaFloresta = floresta.exibir(jogador);
+
+            switch (escolhaFloresta) {
+
+                case 1:
+                    System.out.println("\nVocê decidiu lutar!");
+                    Goblin goblin = new Goblin();
+                    Combate combate = new Combate(jogador, goblin, console);
+                    jogando = false;
+                    combate.iniciar();
+                    iniciarMenuPrincipal();
+                    break;
+
+                case 0:
+                    System.out.println("\nVocê fugiu de volta.");
+                    jogando = false;
+                    iniciarMenuPrincipal();
+                    break;
+
+                default:
+                    System.out.println("\nOpção inválida!");
+                    break;
+
+            }
+        }
+    }
 }
