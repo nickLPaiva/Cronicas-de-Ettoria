@@ -11,6 +11,8 @@ public class MenuInicial {
 
     public int exibir() { //Cria a função exibir
 
+        console.limparTela();
+
         System.out.println("=============== Crônicas de Ettoria ===============");
 
         System.out.println("\n1 - Novo Jogo");

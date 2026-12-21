@@ -1,9 +1,6 @@
 package RPG.mundo;
 
-import RPG.combate.Combate;
 import RPG.entrada.Console;
-import RPG.monstros.Goblin;
-import RPG.personagem.Monstro;
 import RPG.personagem.Personagem;
 
 public class Floresta {
@@ -15,7 +12,9 @@ public class Floresta {
 
     public int exibir(Personagem jogador) {
 
-        System.out.println("\n=============== FLORESTA ===============");
+        console.limparTela();
+
+        System.out.println("=============== FLORESTA ===============");
 
         System.out.println("\nVocê adentrou a floresta");
         System.out.println("Um monstro apareceu");

@@ -11,7 +11,9 @@ public class MenuPrincipal {
 
     public int exibir() {
 
-        System.out.println("\n=============== Crônicas de Ettoria ===============");
+        console.limparTela();
+
+        System.out.println("=============== Crônicas de Ettoria ===============");
 
         System.out.println("\nVocê está em Ettoria.");
 

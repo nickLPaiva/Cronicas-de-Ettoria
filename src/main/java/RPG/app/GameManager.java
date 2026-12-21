@@ -38,6 +38,7 @@ public class GameManager {
             switch (escolhaMenuInicial) {
 
                 case 1:
+                    console.limparTela();
                     jogando = false;
                     jogador = menuCriacao.criarPersonagem();
                     iniciarMenuPrincipal();
@@ -49,15 +50,12 @@ public class GameManager {
                     break;
 
                 default:
+                    console.limparTela();
                     System.out.println("\nOpção inválida!");
-                    System.out.println();
+                    console.pausarTela();
                     break;
             }
-
         }
-
-
-
     }
 
     private void iniciarMenuPrincipal() {
@@ -88,8 +86,12 @@ public class GameManager {
                     break;
 
                 case 5:
-                    System.out.println("\n============================== " + jogador.getNome() + " ==============================");
+                    jogando = false;
+                    console.limparTela();
+                    System.out.println("============================== " + jogador.getNome() + " ==============================");
                     System.out.println("\nVida: " + jogador.getVida() + "/" + jogador.getVidaMaxima() + " | " + "Ataque: " + jogador.getAtaque() + " | " + "Defesa: " + jogador.getDefesa() + " | " + "Ouro: " + jogador.getOuro() + " | " + "Nível: " + jogador.getNivel());
+                    console.pausarTela();
+                    jogando = true;
                     break;
 
                 case 0:
@@ -99,14 +101,12 @@ public class GameManager {
                     break;
 
                 default:
+                    console.limparTela();
                     System.out.println("\nOpção inválida!");
+                    console.pausarTela();
                     break;
             }
-
-
-
         }
-
     }
 
     private void iniciarFloresta() {
@@ -121,6 +121,7 @@ public class GameManager {
 
                 case 1:
                     System.out.println("\nVocê decidiu lutar!");
+                    console.pausarTela();
                     Goblin goblin = new Goblin();
                     Combate combate = new Combate(jogador, goblin, console);
                     jogando = false;
@@ -130,12 +131,14 @@ public class GameManager {
 
                 case 0:
                     System.out.println("\nVocê fugiu de volta.");
+                    console.pausarTela();
                     jogando = false;
                     iniciarMenuPrincipal();
                     break;
 
                 default:
                     System.out.println("\nOpção inválida!");
+                    console.pausarTela();
                     break;
 
             }

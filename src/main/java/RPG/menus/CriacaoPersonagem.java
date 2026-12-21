@@ -13,7 +13,7 @@ public class CriacaoPersonagem {
     public Personagem criarPersonagem() {
 
 
-        System.out.println("\n========== Criando seu Herói ==========");
+        System.out.println("========== Criando seu Herói ==========");
 
         System.out.print("\nEscolha seu Nome: ");
         String nome = console.lerTexto();

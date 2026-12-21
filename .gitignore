@@ -37,3 +37,22 @@ build/
 
 ### Mac OS ###
 .DS_Store
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Sensitive files
+*.pem
+*.key
+*.p12
+*.jks
+
+# Java compiled files
+*.class
+out/

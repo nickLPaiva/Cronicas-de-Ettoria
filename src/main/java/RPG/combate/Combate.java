@@ -20,11 +20,12 @@ public class Combate {
 
     public void exibirStatus() {
 
-        System.out.println("\n============================== COMBATE ==============================");
+        console.limparTela();
 
-        System.out.print("\n" + jogador.getNome() + " - " + "Vida: " + jogador.getVida() + "/" + jogador.getVidaMaxima() + " - " + "Dano: " + jogador.getAtaque() + " - " + "Defesa: " + jogador.getDefesa() + " | ");
+        System.out.println("============================== COMBATE ==============================");
+
+        System.out.println("\n" + jogador.getNome() + " - " + "Vida: " + jogador.getVida() + "/" + jogador.getVidaMaxima() + " - " + "Dano: " + jogador.getAtaque() + " - " + "Defesa: " + jogador.getDefesa());
         System.out.println(monstro.getNome() + " - " + "Vida: " + monstro.getVida() + "/" + monstro.getVidaMaxima() + " - " +  "Dano: " + monstro.getAtaque() + " - " + "Defesa: " + monstro.getDefesa());
-        System.out.println();
     }
 
     public void iniciar() {
@@ -33,8 +34,8 @@ public class Combate {
 
         while (jogador.getVida() > 0 && monstro.getVida() > 0) {
 
-            System.out.println("Sua vez de Atacar!");
-            System.out.println("O que você faz?");
+            System.out.println("\nSua vez de Atacar!");
+            System.out.println("\nO que você faz?");
 
             System.out.println("\n1 - Atacar com espada");
 
@@ -59,10 +60,14 @@ public class Combate {
                         jogador.receberDano(danoMonstro);
 
                         System.out.println("O monstro " + monstro.getNome() + " causou " + danoMonstro + " de dano em você");
+
+                        console.pausarTela(); // Ta dando erro de opção inválida (consertar depois)
                     }
 
                 default:
+                    console.limparTela();
                     System.out.println("\nOpção inválida!");
+                    console.pausarTela();
             }
 
             exibirStatus();
@@ -70,14 +75,15 @@ public class Combate {
             if (jogador.getVida() == 0) {
 
                 System.out.println("Você perdeu");
+                console.pausarTela();
 
 
             } else if (monstro.getVida() == 0) {
 
                 System.out.println("Você venceu!");
+                console.pausarTela();
 
             }
-
         }
     }
 }
