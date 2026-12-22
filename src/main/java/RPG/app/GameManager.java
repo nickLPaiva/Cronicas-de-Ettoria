@@ -8,6 +8,7 @@ import RPG.menus.MenuPrincipal;
 import RPG.monstros.Goblin;
 import RPG.mundo.Ettoria;
 import RPG.mundo.Floresta;
+import RPG.mundo.VilaCentral;
 import RPG.personagem.Personagem;
 
 public class GameManager {
@@ -19,6 +20,7 @@ public class GameManager {
     private Floresta floresta;
     private Personagem jogador;
     private Ettoria ettoria;
+    private VilaCentral vilaCentral;
 
     public GameManager() {
 
@@ -28,6 +30,7 @@ public class GameManager {
         menuPrincipal = new MenuPrincipal(console);
         floresta = new Floresta(console);
         ettoria = new Ettoria(console);
+        vilaCentral = new VilaCentral(console);
     }
 
     public void iniciar() { //Cria a função iniciar
@@ -103,6 +106,7 @@ public class GameManager {
 
                 case 1:
                     //Vila Central
+                    iniciarVilaCentral();
                     break;
 
                 case 2:
@@ -130,6 +134,43 @@ public class GameManager {
                 default:
                     console.limparTela();
                     System.out.println("\nOpção inválida!");
+                    console.pausarTela();
+                    break;
+            }
+        }
+    }
+
+    private void iniciarVilaCentral() {
+
+        boolean jogando = true;
+
+        while (jogando) {
+
+            int escolhaVilaCentral = vilaCentral.exibir(jogador);
+
+            switch (escolhaVilaCentral) {
+
+                case 1:
+                    //Ferreiro
+                    break;
+
+                case 2:
+                    //Hospedagem
+                    break;
+
+                case 3:
+                    //Loja
+                    break;
+
+                case 0:
+                    //Sair da Vila Central
+                    jogando = false;
+                    ettoria.exibir();
+                    break;
+
+                default:
+                    console.limparTela();
+                    System.out.println("Opção inválida!");
                     console.pausarTela();
                     break;
             }
