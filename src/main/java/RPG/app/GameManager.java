@@ -6,6 +6,7 @@ import RPG.menus.CriacaoPersonagem;
 import RPG.menus.MenuInicial;
 import RPG.menus.MenuPrincipal;
 import RPG.monstros.Goblin;
+import RPG.mundo.Ettoria;
 import RPG.mundo.Floresta;
 import RPG.personagem.Personagem;
 
@@ -17,6 +18,7 @@ public class GameManager {
     private MenuPrincipal menuPrincipal;
     private Floresta floresta;
     private Personagem jogador;
+    private Ettoria ettoria;
 
     public GameManager() {
 
@@ -25,6 +27,7 @@ public class GameManager {
         menuCriacao = new CriacaoPersonagem(console);
         menuPrincipal = new MenuPrincipal(console);
         floresta = new Floresta(console);
+        ettoria = new Ettoria(console);
     }
 
     public void iniciar() { //Cria a função iniciar
@@ -69,23 +72,47 @@ public class GameManager {
             switch (escolhaMenuPrincipal) {
 
                 case 1:
-                    //Ferreiro
+                    //Ettoria
+                    iniciarEttoria();
+                    break;
+
+                case 0:
+                    //Sair
+                    jogando = false;
+                    menuInicial.exibir();
+                    break;
+
+                default:
+                    console.limparTela();
+                    System.out.println("\nOpção inválida!");
+                    console.pausarTela();
+                    break;
+            }
+        }
+    }
+
+    private void iniciarEttoria() {
+
+        boolean jogando = true;
+
+        while(jogando) {
+
+            int escolhaEttoria = ettoria.exibir();
+
+            switch (escolhaEttoria) {
+
+                case 1:
+                    //Vila Central
                     break;
 
                 case 2:
+                    //Floresta
                     jogando = false;
                     iniciarFloresta();
                     break;
 
                 case 3:
-                    //Acampar
-                    break;
-
-                case 4:
-                    //Hospedagem
-                    break;
-
-                case 5:
+                    //Status
                     jogando = false;
                     console.limparTela();
                     System.out.println("============================== " + jogador.getNome() + " ==============================");
@@ -95,9 +122,9 @@ public class GameManager {
                     break;
 
                 case 0:
-                    //Sair
+                    //Sair de Ettoria
                     jogando = false;
-                    menuInicial.exibir();
+                    menuPrincipal.exibir();
                     break;
 
                 default:

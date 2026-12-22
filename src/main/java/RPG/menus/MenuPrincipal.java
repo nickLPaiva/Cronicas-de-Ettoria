@@ -15,14 +15,7 @@ public class MenuPrincipal {
 
         System.out.println("=============== Crônicas de Ettoria ===============");
 
-        System.out.println("\nVocê está em Ettoria.");
-
-        System.out.println("\n1 - Ir ao ferreiro - em breve");
-        System.out.println("2 - Ir para a floresta");
-        System.out.println("3 - Acampar (Risco de Evento) - em breve");
-        System.out.println("4 - Hospedagem (15 Ouros) - em breve");
-        System.out.println("5 - Ver status");
-
+        System.out.println("\n1 - Adentrar em Ettoria");
         System.out.println("0 - Sair");
 
         System.out.print("\nEscolha uma Opção: ");
