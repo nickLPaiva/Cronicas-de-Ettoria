@@ -15,7 +15,7 @@ public class MenuPrincipal {
 
         System.out.println("=============== Crônicas de Ettoria ===============");
 
-        System.out.println("\n1 - Adentrar em Ettoria");
+        System.out.println("\n1 - Adentrar no Reino de Ettoria");
         System.out.println("0 - Sair");
 
         System.out.print("\nEscolha uma Opção: ");

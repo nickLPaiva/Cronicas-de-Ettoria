@@ -153,14 +153,14 @@ public class GameManager {
                     Combate combate = new Combate(jogador, goblin, console);
                     jogando = false;
                     combate.iniciar();
-                    iniciarMenuPrincipal();
+                    iniciarEttoria();
                     break;
 
                 case 0:
                     System.out.println("\nVocê fugiu de volta.");
                     console.pausarTela();
                     jogando = false;
-                    iniciarMenuPrincipal();
+                    iniciarEttoria();
                     break;
 
                 default:

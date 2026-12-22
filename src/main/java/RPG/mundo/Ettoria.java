@@ -15,7 +15,7 @@ public class Ettoria {
 
         System.out.println("=============== Ettoria ===============");
 
-        System.out.println("\nVocê está em Ettoria.");
+        System.out.println("\nVocê está no Reino de Ettoria.");
 
         System.out.println("\n1 - Ir à Vila Central");
         System.out.println("2 - Ir para a floresta");
