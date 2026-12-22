@@ -61,13 +61,15 @@ public class Combate {
 
                         System.out.println("O monstro " + monstro.getNome() + " causou " + danoMonstro + " de dano em você");
 
-                        console.pausarTela(); // Ta dando erro de opção inválida (consertar depois)
+                        console.pausarTela();
                     }
+                    break;
 
                 default:
                     console.limparTela();
                     System.out.println("\nOpção inválida!");
                     console.pausarTela();
+                    break;
             }
 
             exibirStatus();
@@ -76,7 +78,6 @@ public class Combate {
 
                 System.out.println("Você perdeu");
                 console.pausarTela();
-
 
             } else if (monstro.getVida() == 0) {
 
